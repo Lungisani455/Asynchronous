@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Signup Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h2>Signup Portal</h2>
+  <form id="signupForm">
+    <label>Username:
+      <input type="text" id="username">
+      <span id="userError"></span>
+    </label>
+    <label>Email:
+      <input type="email" id="email">
+      <span id="emailError"></span>
+    </label>
+    <label>Password:
+      <input type="password" id="password">
+      <span id="passError"></span>
+    </label>
+    <label>
+      <input type="checkbox" id="terms"> Accept Terms
+    </label>
+    <button type="submit">Sign Up</button>
+  </form>
+
+  <hr>
+  <button id="resendBtn" disabled>Resend Verification (10s)</button>
+
+  <script src="validation.js"></script>
+  <script src="async.js"></script>
+</body>
+</html>
